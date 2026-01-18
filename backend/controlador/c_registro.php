@@ -19,12 +19,19 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
     }
 
     //tercer paso, guardar los datos en la base de datos llamando a dao
-    if(guardarUsuario($conexion, $usuario)){
-        http_response_code(201);
-        echo "Usuario registrado exitosamente.";
-    } else {
+    try{
+        if(guardarUsuario($conexion, $usuario)){
+            http_response_code(201);
+            echo "Usuario registrado exitosamente.";
+        } else {
+            http_response_code(500);
+            echo "Error al registrar el usuario.";
+        }
+
+    }catch(Exception $e){
         http_response_code(500);
-        echo "Error al registrar el usuario.";
+        echo "Error del servidor: " . $e->getMessage();
+
     }
 
 }

@@ -17,5 +17,5 @@
         }
     }
 
-    $conexion = conectarBD();
+    conectarBD();
 ?>
