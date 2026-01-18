@@ -1,0 +1,23 @@
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+  
+}
+
+form{
+    border: #000 2px solid;
+}
+
+.input-contenedor{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    width: 300px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+}
